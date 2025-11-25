@@ -2,7 +2,6 @@
 
 Principal Engineer @ Nitro  
 Location: Dublin  
-[umatrangolo.io](https://umatrangolo.io)
 
 ---
 
@@ -35,9 +34,8 @@ Location: Dublin
 
 ### 📫 Get in Touch
 
-- [Personal Website](https://umatrangolo.io)  
 - [Email](mailto:ugo.matrangolo@gmail.com)
-
+- [Resume](https://umatrangolo.github.io/resume.pdf)
 ---
 
 <!--
